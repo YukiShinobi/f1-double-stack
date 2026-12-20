@@ -1,0 +1,4 @@
+car,arrival_s,service_s,reset_s
+A,12.5,2.5,1
+B,14,2.2,0.8
+C,21.3,2.4,1
